@@ -24,3 +24,5 @@ Because instructors now have the chance to understand how their pupils learn, it
 Artificial intelligence has also been proven to play an integral role in contributing to the restructuring of the learning process. A pilot test carried out by the U.S. Navy involving an AI program called Education Dominance showed that those who participated with the digitized tutor made bigger progress in their studies than those accustomed to the usual learning way. This was due to the system’s ‘one-on-one’ monitoring approach that allowed it to provide feedback to individual learners.
 
 The highlights above are instrumental in offering us a glimpse of how our educational structure would look like in the coming years. Although the full role of [technology in classrooms](https://www.sbs.com.au/news/technology-in-the-classroom-does-it-help-or-hinder) is still being defined, it won’t be long before this definition becomes a solid marker for reference.
+
+Source: [edusson.com](https://edusson.com/write-my-research-paper)
